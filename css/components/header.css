@@ -1,6 +1,4 @@
-
-/* =========================================================
-   SITE HEADER
+/* #region SITE HEADER
 ========================================================= */
 
 .site-header {
@@ -19,24 +17,41 @@
     gap: 24px;
 }
 
+/* #endregion SITE HEADER */
 
-/* =========================================================
-   BRAND
+
+/* #region BRAND
 ========================================================= */
 
 .site-brand {
+    /* BRAND LOGO COLOR */
+    --brand-logo-color: var(--color-blue-light);
+    display: flex;
+    align-items: center;
+    flex-shrink: 1;
+    min-width: 0;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+    color: var(--brand-logo-color);
+}
+
+.brand-text {
     display: flex;
     flex-direction: column;
     min-width: 0;
-    flex-shrink: 1;
     gap: 2px;
 }
 
 .brand-name {
     color: #FFFFFF;
-    font-size: 1rem;
-    font-weight: 750;
-    letter-spacing: 0.12em;
+    font-size: 2rem;
+    font-weight: 450;
+    letter-spacing: 0.06em;
 }
 
 .brand-subtitle {
@@ -46,9 +61,10 @@
     letter-spacing: 0.12em;
 }
 
+/* #endregion BRAND */
 
-/* =========================================================
-   DESKTOP NAVIGATION
+
+/* #region DESKTOP NAVIGATION
 ========================================================= */
 
 .nav-links {
@@ -76,15 +92,15 @@
             position: relative;
         }
 
-        .nav-links a[aria-current="page"]::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            right: 0;
-            bottom: -8px;
-            height: 2px;
-            background: var(--color-blue-light);
-        }
+            .nav-links a[aria-current="page"]::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                right: 0;
+                bottom: -8px;
+                height: 2px;
+                background: var(--color-blue-light);
+            }
 
     .nav-links .nav-contact {
         padding: 9px 17px;
@@ -97,9 +113,10 @@
             background: var(--color-navy-light);
         }
 
+/* #endregion DESKTOP NAVIGATION */
 
-/* =========================================================
-   MOBILE MENU BUTTON
+
+/* #region MOBILE MENU BUTTON
 ========================================================= */
 
 .nav-toggle {
@@ -124,32 +141,32 @@
         border-radius: 2px;
     }
 
+/* #endregion MOBILE MENU BUTTON */
 
 
-/* =========================================================
-   RESPONSIVE NAVIGATION
+/* #region RESPONSIVE NAVIGATION
 ========================================================= */
 
 @media (max-width: 950px) {
+
+    /* TABLET AND MOBILE HEADER */
 
     .navbar {
         min-height: 72px;
     }
 
+    .brand-icon {
+        width: 44px;
+        height: 44px;
+    }
+
     .nav-toggle {
         display: flex;
-        width: 42px;
-        height: 42px;
-        padding: 9px;
         flex-shrink: 0;
-        flex-direction: column;
-        justify-content: center;
-        gap: 6px;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        border-radius: var(--border-radius);
-        background: transparent;
-        cursor: pointer;
     }
+
+
+    /* MOBILE NAVIGATION MENU */
 
     .nav-links {
         display: none;
@@ -174,7 +191,8 @@
             padding: 13px 0;
         }
 
-            /* Active Page Indicator */
+
+            /* ACTIVE PAGE INDICATOR */
 
             .nav-links a[aria-current="page"] {
                 position: relative;
@@ -193,3 +211,4 @@
                 }
 }
 
+/* #endregion RESPONSIVE NAVIGATION */

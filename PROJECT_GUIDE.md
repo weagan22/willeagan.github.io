@@ -39,6 +39,7 @@ Website/
 ├── index.html
 ├── 404.html
 ├── PROJECT_GUIDE.md
+├── favicon.svg
 │
 ├── components/
 │   ├── header.html
