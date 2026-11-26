@@ -1,9 +1,32 @@
+
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="2 3 39 18"
+     width="48"
+     height="48"
+     viewBox="-4 -12 49 49"
      fill="none"
      stroke="#63A9CC"
-     stroke-width="2"
      stroke-linecap="round"
-     stroke-linejoin="round">
-  <path d="m3 4 5 16 6-10 6 10 6-16m0 0h14m-17 8h11m-14 8h16"/>
+     stroke-linejoin="round"
+     role="img"
+     aria-labelledby="logo-title">
+
+  <title id="logo-title">Logo</title>
+
+  <!-- Outer circular arc -->
+  <path
+    d="M40.46 15.17
+       A21 21 0 1 1 32.62 -4.43"
+    stroke-width="1.6"
+  />
+
+  <!-- Initials -->
+  <path
+    d="m3 4 5 16 6-10 6 10 6-16
+       m0 0h14
+       m-17 8h11
+       m-14 8h16"
+    stroke-width="2.4"
+  />
+
 </svg>
+
