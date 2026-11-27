@@ -25,7 +25,7 @@
 
 .site-brand {
     /* BRAND LOGO COLOR */
-    --brand-logo-color: var(--color-blue-light);
+    --brand-logo-color: var(--color-navy-light);
     display: flex;
     align-items: center;
     flex-shrink: 1;
@@ -155,10 +155,6 @@
         min-height: 72px;
     }
 
-    .brand-icon {
-        width: 44px;
-        height: 44px;
-    }
 
     .nav-toggle {
         display: flex;
